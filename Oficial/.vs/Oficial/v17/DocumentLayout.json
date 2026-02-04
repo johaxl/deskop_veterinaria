@@ -1,0 +1,573 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\PROYECTO\\Oficial\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|d:\\proyecto\\oficial\\oficial\\configuracion\\conexionmysql.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|solutionrelative:oficial\\configuracion\\conexionmysql.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|D:\\PROYECTO\\Oficial\\oficial\\veterinarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|solutionrelative:oficial\\veterinarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|d:\\proyecto\\oficial\\oficial\\inicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|solutionrelative:oficial\\inicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|d:\\proyecto\\oficial\\oficial\\entidades\\log.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|solutionrelative:oficial\\entidades\\log.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|D:\\PROYECTO\\Oficial\\oficial\\mascotas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|solutionrelative:oficial\\mascotas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|D:\\PROYECTO\\Oficial\\oficial\\nuevoveterinario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|solutionrelative:oficial\\nuevoveterinario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|d:\\proyecto\\oficial\\oficial\\entidades\\consulta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|solutionrelative:oficial\\entidades\\consulta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|d:\\proyecto\\oficial\\oficial\\concultas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|solutionrelative:oficial\\concultas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|D:\\PROYECTO\\Oficial\\oficial\\concultas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|solutionrelative:oficial\\concultas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|D:\\PROYECTO\\Oficial\\oficial\\clientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|solutionrelative:oficial\\clientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|d:\\proyecto\\oficial\\oficial\\concultas.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|solutionrelative:oficial\\concultas.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|d:\\proyecto\\oficial\\oficial\\inicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|solutionrelative:oficial\\inicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|d:\\proyecto\\oficial\\oficial\\entidades\\veterinarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|solutionrelative:oficial\\entidades\\veterinarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|d:\\proyecto\\oficial\\oficial\\clientes.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|solutionrelative:oficial\\clientes.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|d:\\proyecto\\oficial\\oficial\\entidades\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|solutionrelative:oficial\\entidades\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|d:\\proyecto\\oficial\\oficial\\clientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|solutionrelative:oficial\\clientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|d:\\proyecto\\oficial\\oficial\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|solutionrelative:oficial\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|d:\\proyecto\\oficial\\oficial\\entidades\\mascota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|solutionrelative:oficial\\entidades\\mascota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|d:\\proyecto\\oficial\\oficial\\editarconsulta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|solutionrelative:oficial\\editarconsulta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|D:\\PROYECTO\\Oficial\\oficial\\editarconsulta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|solutionrelative:oficial\\editarconsulta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|d:\\proyecto\\oficial\\oficial\\veterinarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|solutionrelative:oficial\\veterinarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|D:\\PROYECTO\\Oficial\\oficial\\editarveterinario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|solutionrelative:oficial\\editarveterinario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|D:\\PROYECTO\\Oficial\\oficial\\editarmascota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|solutionrelative:oficial\\editarmascota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|D:\\PROYECTO\\Oficial\\oficial\\editarcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|solutionrelative:oficial\\editarcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|d:\\proyecto\\oficial\\oficial\\oficial.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|solutionrelative:oficial\\oficial.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|d:\\proyecto\\oficial\\oficial\\concultas.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|solutionrelative:oficial\\concultas.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|d:\\proyecto\\oficial\\oficial\\nuevoveterinario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|solutionrelative:oficial\\nuevoveterinario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|d:\\proyecto\\oficial\\oficial\\editarveterinario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|solutionrelative:oficial\\editarveterinario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|d:\\proyecto\\oficial\\oficial\\editarmascota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|solutionrelative:oficial\\editarmascota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|d:\\proyecto\\oficial\\oficial\\editarcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|solutionrelative:oficial\\editarcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|d:\\proyecto\\oficial\\oficial\\nuevoveterinario.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|solutionrelative:oficial\\nuevoveterinario.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|d:\\proyecto\\oficial\\oficial\\veterinarios.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|solutionrelative:oficial\\veterinarios.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|d:\\proyecto\\oficial\\oficial\\mascotas.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|solutionrelative:oficial\\mascotas.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|d:\\proyecto\\oficial\\oficial\\editarcliente.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CC18741-4AA9-4336-B09E-7E98E165A1CC}|Oficial\\Oficial.csproj|solutionrelative:oficial\\editarcliente.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ConexionMySql.cs",
+              "DocumentMoniker": "D:\\PROYECTO\\Oficial\\Oficial\\Configuracion\\ConexionMySql.cs",
+              "RelativeDocumentMoniker": "Oficial\\Configuracion\\ConexionMySql.cs",
+              "ToolTip": "D:\\PROYECTO\\Oficial\\Oficial\\Configuracion\\ConexionMySql.cs",
+              "RelativeToolTip": "Oficial\\Configuracion\\ConexionMySql.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T18:11:16.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Veterinarios.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\PROYECTO\\Oficial\\Oficial\\Veterinarios.cs",
+              "RelativeDocumentMoniker": "Oficial\\Veterinarios.cs",
+              "ToolTip": "D:\\PROYECTO\\Oficial\\Oficial\\Veterinarios.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Oficial\\Veterinarios.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T23:15:21.861Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NuevoVeterinario.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\PROYECTO\\Oficial\\Oficial\\NuevoVeterinario.cs",
+              "RelativeDocumentMoniker": "Oficial\\NuevoVeterinario.cs",
+              "ToolTip": "D:\\PROYECTO\\Oficial\\Oficial\\NuevoVeterinario.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Oficial\\NuevoVeterinario.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T15:35:13.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Mascotas.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\PROYECTO\\Oficial\\Oficial\\Mascotas.cs",
+              "RelativeDocumentMoniker": "Oficial\\Mascotas.cs",
+              "ToolTip": "D:\\PROYECTO\\Oficial\\Oficial\\Mascotas.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Oficial\\Mascotas.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T14:09:56.183Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Log.cs",
+              "DocumentMoniker": "D:\\PROYECTO\\Oficial\\Oficial\\Entidades\\Log.cs",
+              "RelativeDocumentMoniker": "Oficial\\Entidades\\Log.cs",
+              "ToolTip": "D:\\PROYECTO\\Oficial\\Oficial\\Entidades\\Log.cs",
+              "RelativeToolTip": "Oficial\\Entidades\\Log.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T17:23:27.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Inicio.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\PROYECTO\\Oficial\\Oficial\\Inicio.cs",
+              "RelativeDocumentMoniker": "Oficial\\Inicio.cs",
+              "ToolTip": "D:\\PROYECTO\\Oficial\\Oficial\\Inicio.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Oficial\\Inicio.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T00:28:59.877Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Consulta.cs",
+              "DocumentMoniker": "D:\\PROYECTO\\Oficial\\Oficial\\Entidades\\Consulta.cs",
+              "RelativeDocumentMoniker": "Oficial\\Entidades\\Consulta.cs",
+              "ToolTip": "D:\\PROYECTO\\Oficial\\Oficial\\Entidades\\Consulta.cs",
+              "RelativeToolTip": "Oficial\\Entidades\\Consulta.cs",
+              "ViewState": "AgIAAKsAAAAAAAAAAAAcwLIAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T01:10:29.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Concultas.Designer.cs",
+              "DocumentMoniker": "D:\\PROYECTO\\Oficial\\Oficial\\Concultas.Designer.cs",
+              "RelativeDocumentMoniker": "Oficial\\Concultas.Designer.cs",
+              "ToolTip": "D:\\PROYECTO\\Oficial\\Oficial\\Concultas.Designer.cs",
+              "RelativeToolTip": "Oficial\\Concultas.Designer.cs",
+              "ViewState": "AgIAAGgBAAAAAAAAAAAwwHMBAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T02:08:21.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Concultas.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\PROYECTO\\Oficial\\Oficial\\Concultas.cs",
+              "RelativeDocumentMoniker": "Oficial\\Concultas.cs",
+              "ToolTip": "D:\\PROYECTO\\Oficial\\Oficial\\Concultas.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Oficial\\Concultas.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T01:28:19.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Inicio.cs",
+              "DocumentMoniker": "D:\\PROYECTO\\Oficial\\Oficial\\Inicio.cs",
+              "RelativeDocumentMoniker": "Oficial\\Inicio.cs",
+              "ToolTip": "D:\\PROYECTO\\Oficial\\Oficial\\Inicio.cs",
+              "RelativeToolTip": "Oficial\\Inicio.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAwwCUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T01:08:47.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Clientes.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\PROYECTO\\Oficial\\Oficial\\Clientes.cs",
+              "RelativeDocumentMoniker": "Oficial\\Clientes.cs",
+              "ToolTip": "D:\\PROYECTO\\Oficial\\Oficial\\Clientes.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Oficial\\Clientes.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T19:07:52.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Concultas.cs",
+              "DocumentMoniker": "D:\\PROYECTO\\Oficial\\Oficial\\Concultas.cs",
+              "RelativeDocumentMoniker": "Oficial\\Concultas.cs",
+              "ToolTip": "D:\\PROYECTO\\Oficial\\Oficial\\Concultas.cs",
+              "RelativeToolTip": "Oficial\\Concultas.cs",
+              "ViewState": "AgIAACcBAAAAAAAAAADwvzoBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T16:34:13.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Veterinarios.cs",
+              "DocumentMoniker": "D:\\PROYECTO\\Oficial\\Oficial\\Entidades\\Veterinarios.cs",
+              "RelativeDocumentMoniker": "Oficial\\Entidades\\Veterinarios.cs",
+              "ToolTip": "D:\\PROYECTO\\Oficial\\Oficial\\Entidades\\Veterinarios.cs",
+              "RelativeToolTip": "Oficial\\Entidades\\Veterinarios.cs",
+              "ViewState": "AgIAAKIAAAAAAAAAAAAgwK0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T23:44:02.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Clientes.Designer.cs",
+              "DocumentMoniker": "D:\\PROYECTO\\Oficial\\Oficial\\Clientes.Designer.cs",
+              "RelativeDocumentMoniker": "Oficial\\Clientes.Designer.cs",
+              "ToolTip": "D:\\PROYECTO\\Oficial\\Oficial\\Clientes.Designer.cs",
+              "RelativeToolTip": "Oficial\\Clientes.Designer.cs",
+              "ViewState": "AgIAAOAAAAAAAAAAAAAowDsBAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T17:36:21.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Clientes.cs",
+              "DocumentMoniker": "D:\\PROYECTO\\Oficial\\Oficial\\Clientes.cs",
+              "RelativeDocumentMoniker": "Oficial\\Clientes.cs",
+              "ToolTip": "D:\\PROYECTO\\Oficial\\Oficial\\Clientes.cs",
+              "RelativeToolTip": "Oficial\\Clientes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T19:13:15.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "D:\\PROYECTO\\Oficial\\Oficial\\Entidades\\Cliente.cs",
+              "RelativeDocumentMoniker": "Oficial\\Entidades\\Cliente.cs",
+              "ToolTip": "D:\\PROYECTO\\Oficial\\Oficial\\Entidades\\Cliente.cs",
+              "RelativeToolTip": "Oficial\\Entidades\\Cliente.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAswAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T17:16:12.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\PROYECTO\\Oficial\\Oficial\\Program.cs",
+              "RelativeDocumentMoniker": "Oficial\\Program.cs",
+              "ToolTip": "D:\\PROYECTO\\Oficial\\Oficial\\Program.cs",
+              "RelativeToolTip": "Oficial\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T23:17:40.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Mascota.cs",
+              "DocumentMoniker": "D:\\PROYECTO\\Oficial\\Oficial\\Entidades\\Mascota.cs",
+              "RelativeDocumentMoniker": "Oficial\\Entidades\\Mascota.cs",
+              "ToolTip": "D:\\PROYECTO\\Oficial\\Oficial\\Entidades\\Mascota.cs",
+              "RelativeToolTip": "Oficial\\Entidades\\Mascota.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T19:21:16.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Veterinarios.cs",
+              "DocumentMoniker": "D:\\PROYECTO\\Oficial\\Oficial\\Veterinarios.cs",
+              "RelativeDocumentMoniker": "Oficial\\Veterinarios.cs",
+              "ToolTip": "D:\\PROYECTO\\Oficial\\Oficial\\Veterinarios.cs",
+              "RelativeToolTip": "Oficial\\Veterinarios.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAAAIIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T23:51:15.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EditarConsulta.cs",
+              "DocumentMoniker": "D:\\PROYECTO\\Oficial\\Oficial\\EditarConsulta.cs",
+              "RelativeDocumentMoniker": "Oficial\\EditarConsulta.cs",
+              "ToolTip": "D:\\PROYECTO\\Oficial\\Oficial\\EditarConsulta.cs",
+              "RelativeToolTip": "Oficial\\EditarConsulta.cs",
+              "ViewState": "AgIAAKMAAAAAAAAAAAAhwKsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T02:50:02.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EditarConsulta.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\PROYECTO\\Oficial\\Oficial\\EditarConsulta.cs",
+              "RelativeDocumentMoniker": "Oficial\\EditarConsulta.cs",
+              "ToolTip": "D:\\PROYECTO\\Oficial\\Oficial\\EditarConsulta.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Oficial\\EditarConsulta.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T02:48:30.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "EditarVeterinario.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\PROYECTO\\Oficial\\Oficial\\EditarVeterinario.cs",
+              "RelativeDocumentMoniker": "Oficial\\EditarVeterinario.cs",
+              "ToolTip": "D:\\PROYECTO\\Oficial\\Oficial\\EditarVeterinario.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Oficial\\EditarVeterinario.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T00:30:33.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "EditarMascota.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\PROYECTO\\Oficial\\Oficial\\EditarMascota.cs",
+              "RelativeDocumentMoniker": "Oficial\\EditarMascota.cs",
+              "ToolTip": "D:\\PROYECTO\\Oficial\\Oficial\\EditarMascota.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Oficial\\EditarMascota.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T21:06:25.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "EditarCliente.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\PROYECTO\\Oficial\\Oficial\\EditarCliente.cs",
+              "RelativeDocumentMoniker": "Oficial\\EditarCliente.cs",
+              "ToolTip": "D:\\PROYECTO\\Oficial\\Oficial\\EditarCliente.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Oficial\\EditarCliente.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T18:24:43.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Oficial.csproj",
+              "DocumentMoniker": "D:\\PROYECTO\\Oficial\\Oficial\\Oficial.csproj",
+              "RelativeDocumentMoniker": "Oficial\\Oficial.csproj",
+              "ToolTip": "D:\\PROYECTO\\Oficial\\Oficial\\Oficial.csproj",
+              "RelativeToolTip": "Oficial\\Oficial.csproj",
+              "ViewState": "AgIAABMAAAAAAAAAAAAqwB0AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-01T23:14:46.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAACUVAAAAAAAAAAAMwDQVAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-02-01T17:56:20.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Concultas.resx",
+              "DocumentMoniker": "D:\\PROYECTO\\Oficial\\Oficial\\Concultas.resx",
+              "RelativeDocumentMoniker": "Oficial\\Concultas.resx",
+              "ToolTip": "D:\\PROYECTO\\Oficial\\Oficial\\Concultas.resx",
+              "RelativeToolTip": "Oficial\\Concultas.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-02-01T17:56:58.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "NuevoVeterinario.cs",
+              "DocumentMoniker": "D:\\PROYECTO\\Oficial\\Oficial\\NuevoVeterinario.cs",
+              "RelativeDocumentMoniker": "Oficial\\NuevoVeterinario.cs",
+              "ToolTip": "D:\\PROYECTO\\Oficial\\Oficial\\NuevoVeterinario.cs",
+              "RelativeToolTip": "Oficial\\NuevoVeterinario.cs",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAAwC4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T16:33:48.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "EditarVeterinario.cs",
+              "DocumentMoniker": "D:\\PROYECTO\\Oficial\\Oficial\\EditarVeterinario.cs",
+              "RelativeDocumentMoniker": "Oficial\\EditarVeterinario.cs",
+              "ToolTip": "D:\\PROYECTO\\Oficial\\Oficial\\EditarVeterinario.cs",
+              "RelativeToolTip": "Oficial\\EditarVeterinario.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAAAEEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T00:33:12.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "EditarMascota.cs",
+              "DocumentMoniker": "D:\\PROYECTO\\Oficial\\Oficial\\EditarMascota.cs",
+              "RelativeDocumentMoniker": "Oficial\\EditarMascota.cs",
+              "ToolTip": "D:\\PROYECTO\\Oficial\\Oficial\\EditarMascota.cs",
+              "RelativeToolTip": "Oficial\\EditarMascota.cs",
+              "ViewState": "AgIAAL0AAAAAAAAAAAAQwHYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T21:07:14.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "EditarCliente.cs",
+              "DocumentMoniker": "D:\\PROYECTO\\Oficial\\Oficial\\EditarCliente.cs",
+              "RelativeDocumentMoniker": "Oficial\\EditarCliente.cs",
+              "ToolTip": "D:\\PROYECTO\\Oficial\\Oficial\\EditarCliente.cs",
+              "RelativeToolTip": "Oficial\\EditarCliente.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAYwFkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T21:41:35.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "NuevoVeterinario.Designer.cs",
+              "DocumentMoniker": "D:\\PROYECTO\\Oficial\\Oficial\\NuevoVeterinario.Designer.cs",
+              "RelativeDocumentMoniker": "Oficial\\NuevoVeterinario.Designer.cs",
+              "ToolTip": "D:\\PROYECTO\\Oficial\\Oficial\\NuevoVeterinario.Designer.cs",
+              "RelativeToolTip": "Oficial\\NuevoVeterinario.Designer.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAAAFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T23:59:00.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Veterinarios.Designer.cs",
+              "DocumentMoniker": "D:\\PROYECTO\\Oficial\\Oficial\\Veterinarios.Designer.cs",
+              "RelativeDocumentMoniker": "Oficial\\Veterinarios.Designer.cs",
+              "ToolTip": "D:\\PROYECTO\\Oficial\\Oficial\\Veterinarios.Designer.cs",
+              "RelativeToolTip": "Oficial\\Veterinarios.Designer.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAkwBYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T00:14:38.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Mascotas.Designer.cs",
+              "DocumentMoniker": "D:\\PROYECTO\\Oficial\\Oficial\\Mascotas.Designer.cs",
+              "RelativeDocumentMoniker": "Oficial\\Mascotas.Designer.cs",
+              "ToolTip": "D:\\PROYECTO\\Oficial\\Oficial\\Mascotas.Designer.cs",
+              "RelativeToolTip": "Oficial\\Mascotas.Designer.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAswBYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T19:39:22.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "EditarCliente.Designer.cs",
+              "DocumentMoniker": "D:\\PROYECTO\\Oficial\\Oficial\\EditarCliente.Designer.cs",
+              "RelativeDocumentMoniker": "Oficial\\EditarCliente.Designer.cs",
+              "ToolTip": "D:\\PROYECTO\\Oficial\\Oficial\\EditarCliente.Designer.cs",
+              "RelativeToolTip": "Oficial\\EditarCliente.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T18:32:03.182Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

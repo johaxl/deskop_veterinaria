@@ -1,0 +1,1 @@
+server=localhost;user=root;password=root;database=Veterinaria;port=3306
